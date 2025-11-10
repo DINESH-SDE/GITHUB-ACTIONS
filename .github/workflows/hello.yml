@@ -1,0 +1,10 @@
+name: Hello
+on: push
+
+jobs:
+  hello:
+    runs-on: macos-latest
+
+    steps:
+    - name: print hello world
+      run: echo "Hello World"
